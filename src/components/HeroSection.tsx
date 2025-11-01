@@ -14,7 +14,7 @@ const HeroSection = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+      className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat pt-36"
       style={{ backgroundImage: `url(${hero})` }}
     >
       {/* Overlay */}
@@ -52,35 +52,35 @@ const HeroSection = () => {
 
           {/* Date */}
           <p className="text-lg md:text-xl text-[#E6E6E6] uppercase font-[Poppins] tracking-wider mt-4">
-            9<sup>th</sup> November 2025 | AIET Campus
+            9<sup>th</sup> November 2025 | URKI CROSS MIJAR
           </p>
 
           {/* Buttons */}
           <div className="pt-10 flex flex-col sm:flex-row justify-center items-center gap-6">
             <a
-              href="/event"
+              href="/ev"
               className="inline-flex items-center space-x-2 bg-[#8B3A0E] text-white font-bold px-10 py-4 rounded-lg hover:bg-[#A44E17] transform hover:scale-105 transition-all shadow-xl font-[Poppins]"
             >
-              <span>Register Now</span>
+              <span>Event Registeration</span>
               <ArrowRight className="w-5 h-5" />
             </a>
 
             <a
-              href="/food"
+              href="/fo"
               className="inline-flex items-center space-x-2 bg-[#00BFFF] text-black font-bold px-10 py-4 rounded-lg hover:bg-[#33CCFF] transform hover:scale-105 transition-all shadow-xl font-[Poppins]"
             >
-              <span>Book Now</span>
+              <span>Food Booking </span>
               <ArrowRight className="w-5 h-5" />
             </a>
           </div>
 
           {/* Organizers */}
-          <div className="pt-12 text-sm text-gray-300 font-[Poppins]">
-            <p>Mr. Lohit Patgar – Student Co-ordinator</p>
-            <p>Mr. Pradeep Nayak – Faculty Co-ordinator</p>
-            <p>Dr. Ravindra B V – Head of the Department</p>
-          </div>
-        </div>
+          <div className="pt-12 text-sm sm:text-base font-[Poppins] flex flex-wrap justify-center gap-x-8 gap-y-2 text-center font-extrabold text-white">
+  <p>Mr. Lohit Patgar – Forum President</p>
+  <p>Mr. Pradeep Nayak – Faculty Co-ordinator</p>
+  <p>Dr. Ravindra B V – Head of the Department</p>
+</div>
+</div>
       </div>
     </section>
   );

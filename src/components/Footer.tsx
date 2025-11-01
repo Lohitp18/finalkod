@@ -1,108 +1,66 @@
-import { Facebook, Instagram, Youtube, Globe, Mail, Phone } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Globe, Mail, Phone } from "lucide-react";
 
 const Footer = () => {
-  const quickLinks = [
-    { name: 'About', href: '#about' },
-    { name: 'Contact', href: '#contact' },
-    { name: 'Register', href: '#registration' },
-    { name: 'Gallery', href: '#gallery' },
-  ];
-
   return (
-    <footer className="bg-gradient-to-br from-red-900 via-red-800 to-yellow-800 text-white relative overflow-hidden">
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-0 left-0 w-64 h-64 bg-yellow-400 rounded-full filter blur-3xl"></div>
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-red-600 rounded-full filter blur-3xl"></div>
+    <footer className="relative overflow-hidden bg-gradient-to-tr from-yellow-900 via-red-900 to-amber-800 text-white py-14">
+      {/* Soft glowing background circles */}
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute -top-20 left-10 w-72 h-72 bg-yellow-500 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-red-700 rounded-full blur-3xl"></div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-          <div>
-            <div className="flex items-center space-x-3 mb-4">
-              <div className="w-12 h-12 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-xl">KOD</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-xl">Kesarad Onji Dina</h3>
-                <p className="text-sm text-gray-200">Celebrating Tulunadu Culture</p>
-              </div>
-            </div>
-            <p className="text-gray-200 text-sm leading-relaxed">
-              An annual cultural celebration organized by the ISE Department and TechGeekz at Alva's Institute of Engineering & Technology.
-            </p>
-          </div>
+      <div className="relative z-10 max-w-7xl mx-auto px-6 text-center space-y-8">
+        {/* Title Section */}
+        <h2 className="text-4xl sm:text-5xl font-extrabold bg-gradient-to-r from-yellow-300 via-orange-200 to-yellow-100 bg-clip-text text-transparent drop-shadow-lg tracking-wide">
+          Kesarad Onji Dina
+        </h2>
+        <p className="max-w-2xl mx-auto text-sm sm:text-base text-yellow-100/90 leading-relaxed">
+          A celebration of Tulunadu’s rich traditions and heritage — proudly
+          organized by the Department of Information Science & Engineering and
+          TechGeekz, Alva’s Institute of Engineering & Technology.
+        </p>
 
-          <div>
-            <h4 className="font-bold text-lg mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              {quickLinks.map((link) => (
-                <li key={link.name}>
-                  <a
-                    href={link.href}
-                    className="text-gray-200 hover:text-yellow-300 transition-colors flex items-center space-x-2"
-                  >
-                    <span className="w-1.5 h-1.5 bg-yellow-400 rounded-full"></span>
-                    <span>{link.name}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+        {/* Contact Info */}
+        <div className="mt-6 space-y-3 text-yellow-100">
+          <div className="flex items-center justify-center space-x-2">
+            <Mail className="w-5 h-5 text-yellow-300" />
+            <span>lohitpatgar9355@gmail.com</span>
           </div>
-
-          <div>
-            <h4 className="font-bold text-lg mb-4">Contact Us</h4>
-            <div className="space-y-3">
-              <div className="flex items-start space-x-3">
-                <Mail className="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" />
-                <div>
-                  <p className="text-sm text-gray-200">ise@aiet.edu.in</p>
-                  <p className="text-sm text-gray-200">techgeekz@aiet.edu.in</p>
-                </div>
-              </div>
-              <div className="flex items-start space-x-3">
-                <Phone className="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" />
-                <p className="text-sm text-gray-200">+91 XXXXX XXXXX</p>
-              </div>
-              <div className="flex items-start space-x-3">
-                <Globe className="w-5 h-5 text-yellow-400 flex-shrink-0 mt-0.5" />
-                <p className="text-sm text-gray-200">Alva's Institute of Engineering & Technology</p>
-              </div>
-            </div>
+          <div className="flex items-center justify-center space-x-2">
+            <Phone className="w-5 h-5 text-yellow-300" />
+            <span>+91 6362937234</span>
+          </div>
+          <div className="flex items-center justify-center space-x-2">
+            <Globe className="w-5 h-5 text-yellow-300" />
+            <span>Alva’s Institute of Engineering & Technology</span>
           </div>
         </div>
 
-        <div className="border-t border-white border-opacity-20 pt-6">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-sm text-gray-200">
-              © 2025 ISE Department, AIET. All rights reserved.
-            </p>
-            <div className="flex space-x-5">
-              <a
-                href="#"
-                className="w-10 h-10 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all hover:scale-110"
-              >
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all hover:scale-110"
-              >
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all hover:scale-110"
-              >
-                <Youtube className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all hover:scale-110"
-              >
-                <Globe className="w-5 h-5" />
-              </a>
-            </div>
-          </div>
+        {/* Social Icons */}
+        <div className="flex justify-center space-x-5 mt-8">
+          {[
+            { Icon: Facebook, link: "#" },
+            { Icon: Instagram, link: "#" },
+            { Icon: Youtube, link: "#" },
+            { Icon: Globe, link: "#" },
+          ].map(({ Icon, link }, i) => (
+            <a
+              key={i}
+              href={link}
+              className="w-12 h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all hover:scale-110 hover:shadow-lg backdrop-blur-sm"
+            >
+              <Icon className="w-6 h-6 text-yellow-100" />
+            </a>
+          ))}
+        </div>
+
+        {/* Divider & Copyright */}
+        <div className="mt-10 border-t border-yellow-100/20 pt-5">
+          <p className="text-sm text-yellow-200/80">
+            © 2025 Department of ISE, Alva’s Institute of Engineering & Technology.
+            <br />
+            Made with ❤️ by TechGeekz.
+          </p>
         </div>
       </div>
     </footer>

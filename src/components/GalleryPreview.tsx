@@ -67,18 +67,10 @@ const GalleryPreview = () => {
           <div className="relative h-96 bg-gray-200 rounded-3xl overflow-hidden group">
             <img
               src={activeItem.src}
-              alt={activeItem.title}
               className="w-full h-full object-cover"
             />
 
-            {/* Overlay Info */}
-            <div className="absolute inset-0 bg-black bg-opacity-30 flex flex-col items-center justify-center text-center text-white">
-              <h3 className="text-2xl font-bold">{activeItem.title}</h3>
-              <p className="text-sm mt-2">{activeItem.description}</p>
-              <span className="mt-3 px-4 py-1 bg-red-700 rounded-full text-sm">
-                {activeItem.category}
-              </span>
-            </div>
+           
           </div>
 
           {/* Dots Navigation */}
@@ -117,15 +109,7 @@ const GalleryPreview = () => {
         </div>
 
         {/* Full Gallery Button */}
-        <div className="text-center mt-12">
-          <a
-            href='/gallery'
-            className="inline-flex items-center space-x-2 bg-gradient-to-r from-red-700 to-yellow-700 text-white font-bold px-8 py-4 rounded-lg hover:from-red-600 hover:to-yellow-600 transform hover:scale-105 transition-all shadow-lg"
-          >
-            <span>View Full Gallery</span>
-            <ArrowRight className="w-5 h-5" />
-          </a>
-        </div>
+        
       </div>
     </section>
   );
